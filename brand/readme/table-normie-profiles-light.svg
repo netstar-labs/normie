@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="352" viewBox="0 0 860 352" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="351" rx="10" fill="#f4f3f0" stroke="#d1cdc2" stroke-opacity="0.55"/>
+  <g transform="translate(20, 16)">
+    <line x1="0" y1="0.75" x2="820" y2="0.75" stroke="#111c35" stroke-opacity="0.72" stroke-width="1.5"/>
+    <rect x="0" y="0" width="32" height="2" fill="#8a5e08"/>
+    <text x="0.0" y="24" text-anchor="start" fill="#526078" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">FIELD</text>
+    <text x="167.0" y="24" text-anchor="start" fill="#526078" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">PROFILEGSB (GSB/1)</text>
+    <text x="376.0" y="24" text-anchor="start" fill="#526078" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">PROFILESTORAGE (CANON/1)</text>
+    <text x="630.0" y="24" text-anchor="start" fill="#526078" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">PROFILEKEY (KEY/1)</text>
+    <line x1="0" y1="35.5" x2="820" y2="35.5" stroke="#b5afa0" stroke-width="1"/>
+    <text x="0.0" y="62" text-anchor="start" fill="#111c35" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">purpose</text>
+    <text x="167.0" y="62" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Safe Browsing keys</text>
+    <text x="376.0" y="62" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">artifact graph / UI</text>
+    <text x="630.0" y="62" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">URL store key</text>
+    <line x1="0" y1="78.5" x2="820" y2="78.5" stroke="#d1cdc2" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="0.0" y="104" text-anchor="start" fill="#111c35" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">fragment</text>
+    <text x="167.0" y="104" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">dropped</text>
+    <text x="376.0" y="104" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">preserved</text>
+    <text x="630.0" y="104" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">dropped</text>
+    <line x1="0" y1="120.5" x2="820" y2="120.5" stroke="#d1cdc2" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="0.0" y="146" text-anchor="start" fill="#111c35" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">userinfo</text>
+    <text x="167.0" y="146" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">dropped</text>
+    <text x="376.0" y="146" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">dropped (recorded)</text>
+    <text x="630.0" y="146" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">dropped</text>
+    <line x1="0" y1="162.5" x2="820" y2="162.5" stroke="#d1cdc2" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="0.0" y="188" text-anchor="start" fill="#111c35" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">default port</text>
+    <text x="167.0" y="188" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">preserved</text>
+    <text x="376.0" y="188" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">dropped</text>
+    <text x="630.0" y="188" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">dropped</text>
+    <line x1="0" y1="204.5" x2="820" y2="204.5" stroke="#d1cdc2" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="0.0" y="230" text-anchor="start" fill="#111c35" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">percent</text>
+    <text x="167.0" y="230" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">repeated unescape</text>
+    <text x="376.0" y="230" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">RFC 3986 normalize</text>
+    <text x="630.0" y="230" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">repeated unescape</text>
+    <line x1="0" y1="246.5" x2="820" y2="246.5" stroke="#d1cdc2" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="0.0" y="272" text-anchor="start" fill="#111c35" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="400">escape set</text>
+    <text x="167.0" y="272" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">&lt;=0x20,&gt;=0x7f,#,%</text>
+    <text x="376.0" y="272" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">RFC 3986</text>
+    <text x="630.0" y="272" text-anchor="start" fill="#111c35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">&lt;=0x20,&gt;=0x7f,#,%</text>
+    <line x1="0" y1="288.75" x2="820" y2="288.75" stroke="#111c35" stroke-opacity="0.72" stroke-width="1.5"/>
+    <text x="0" y="310" fill="#526078" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.4">TABLE 1 — PROFILE CONTRACT COMPARISON (STAMP THE PROFILE VERSION ON EVERY ROW)</text>
+  </g>
+</svg>
