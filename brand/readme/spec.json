@@ -1,0 +1,188 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grassclaw/markframe/main/spec.schema.json",
+  "extends": "../theme.json",
+  "attribution": false,
+  "divider": true,
+  "hero": {
+    "wordmark": "normie",
+    "eyebrow": "NETSTAR LABS  ·  URL CANONICALIZER",
+    "headline": [
+      "Declared-profile URLs,",
+      "zero external deps."
+    ],
+    "headline_second_accent": "cyan",
+    "subtitle": "Canonicalize untrusted URLs into stamped lookup keys or storage artifacts using a WHATWG grammar, opt-in refang/unwrap, and traces.",
+    "chips": [
+      { "label": "Go 1.24+", "accent": "cyan" },
+      { "label": "0 Deps", "accent": "teal" },
+      { "label": "WHATWG Grammar", "accent": "blue" },
+      { "label": "Apache-2.0", "accent": "violet" }
+    ],
+    "schematic": {
+      "title": "CANONICAL PIPELINE",
+      "left": { "title": "SPLIT", "sub": "0 allocs" },
+      "center": { "title": "PROFILE", "sub1": "GSB/Key/Store", "sub2": "Result.Trace" },
+      "right": { "title": "EXPAND", "sub": "SHA-256" },
+      "status": "gsb/1 · canon/1 · key/1",
+      "status_accent": "teal"
+    }
+  },
+  "nav": [
+    { "label": "Documentation", "url": "#documentation", "accent": "cyan" },
+    { "label": "Why This Exists", "url": "#why-this-exists", "accent": "amber" },
+    { "label": "Three Profiles", "url": "#three-profiles-never-one", "accent": "blue" },
+    { "label": "Usage", "url": "#usage", "accent": "teal" },
+    { "label": "Layout", "url": "#layout", "accent": "violet" },
+    { "label": "Performance", "url": "#performance", "accent": "cyan" }
+  ],
+  "cards": [
+    {
+      "eyebrow": "THREE CONTRACTS  ·  STAMPED",
+      "title": "GSB, Storage & Store-Key",
+      "accent": "cyan",
+      "url": "#three-profiles-never-one",
+      "lines": "Separate GSB lookup, analyst storage, and store-key contracts; stamp every persisted row with its profile for clean migrations.",
+      "footer": "PROFILES.MD  ·  RESULT.TRACE"
+    },
+    {
+      "eyebrow": "ZERO ALLOC SPLIT  ·  FUZZED",
+      "title": "Browser-Aligned Grammar",
+      "accent": "teal",
+      "url": "#why-this-exists",
+      "lines": "Handles backslash folding, last-@ userinfo, # authority cutoffs, and full inet_aton IPv4 radix rules with injected IDNA.",
+      "footer": "83 NS/OP SPLIT  ·  0 ALLOCS/OP"
+    }
+  ],
+  "blocks": {
+    "normie-pipeline": {
+      "type": "diagram",
+      "variant": "schematic",
+      "title": "URL CANONICALIZATION & EXPANSION PIPELINE",
+      "meta": "ZERO EXTERNAL DEPS · INJECTED IDNA SEAM",
+      "caption": "FIG 1 — OPT-IN REFANG AND UNWRAP INTO ZERO-ALLOC GRAMMAR SPLIT, PROFILE CANON, AND STRATEGY EXPANSION",
+      "nodes": [
+        {
+          "title": "REFANG",
+          "sub": "opt-in trace",
+          "accent": "amber",
+          "arrow_label": "OPT"
+        },
+        {
+          "title": "UNWRAP",
+          "sub": "opt-in URL",
+          "accent": "amber",
+          "arrow_label": "RAW"
+        },
+        {
+          "title": "SPLIT",
+          "sub1": "WHATWG split",
+          "sub2": "0 allocs/op",
+          "accent": "cyan",
+          "highlight": true,
+          "arrow_label": "PARTS"
+        },
+        {
+          "title": "CANON",
+          "sub1": "profile rules",
+          "sub2": "host + path",
+          "accent": "blue",
+          "arrow_label": "KEY"
+        },
+        {
+          "title": "EXPAND",
+          "sub1": "GSB or PSL",
+          "sub2": "SHA-256 hash",
+          "accent": "teal"
+        }
+      ],
+      "status": "opt-in Refang & Unwrap recorded in Result.Trace · IDNA injected via Options.IDNA",
+      "status_accent": "teal"
+    },
+    "sec-docs": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "documentation",
+      "index": "01",
+      "eyebrow": "GUIDES & PROFILE SPEC",
+      "title": "Documentation",
+      "meta": "DOCS/ + PROFILES.MD",
+      "accent": "cyan"
+    },
+    "sec-why": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "why-this-exists",
+      "index": "02",
+      "eyebrow": "PARSER DIFFERENTIALS",
+      "title": "Why This Exists",
+      "meta": "BROWSER PARITY · INET_ATON",
+      "accent": "amber"
+    },
+    "sec-profiles": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "three-profiles-never-one",
+      "index": "03",
+      "eyebrow": "SEPARATE CONTRACTS",
+      "title": "Three Profiles, Never One",
+      "meta": "GSB · STORAGE · KEY (/1)",
+      "accent": "blue"
+    },
+    "normie-profiles": {
+      "type": "table",
+      "variant": "booktabs",
+      "caption": "TABLE 1 — PROFILE CONTRACT COMPARISON (STAMP THE PROFILE VERSION ON EVERY ROW)",
+      "copy_fallback": true,
+      "columns": [
+        { "label": "Field", "style": "mono" },
+        { "label": "ProfileGSB (gsb/1)", "style": "sans" },
+        { "label": "ProfileStorage (canon/1)", "style": "sans" },
+        { "label": "ProfileKey (key/1)", "style": "sans" }
+      ],
+      "rows": [
+        ["purpose", "Safe Browsing keys", "artifact graph / UI", "URL store key"],
+        ["fragment", "dropped", "preserved", "dropped"],
+        ["userinfo", "dropped", "dropped (recorded)", "dropped"],
+        ["default port", "preserved", "dropped", "dropped"],
+        ["percent", "repeated unescape", "RFC 3986 normalize", "repeated unescape"],
+        ["escape set", "<=0x20,>=0x7f,#,%", "RFC 3986", "<=0x20,>=0x7f,#,%"]
+      ]
+    },
+    "sec-usage": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "usage",
+      "index": "04",
+      "eyebrow": "API & TRACE EVIDENCE",
+      "title": "Usage",
+      "meta": "NORMIE.CANON + EXPR.HASHES",
+      "accent": "teal"
+    },
+    "sec-layout": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "layout",
+      "index": "05",
+      "eyebrow": "PACKAGE MAP",
+      "title": "Layout",
+      "meta": "ROOT PKG + EXPR/ + CMD/NORMIE/",
+      "accent": "violet"
+    },
+    "sec-perf": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "performance",
+      "index": "06",
+      "eyebrow": "BENCHMARKS & FUZZING",
+      "title": "Performance",
+      "meta": "83 NS/OP SPLIT · 0 ALLOCS",
+      "accent": "cyan"
+    }
+  }
+}

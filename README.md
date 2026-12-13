@@ -1,16 +1,42 @@
-# normie
+<!-- markframe:start -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/hero.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/hero-light.svg"/><img src="./brand/readme/hero.svg" width="100%" alt="normie -- Declared-profile URLs, zero external deps."/></picture>
+</p>
+
+<p align="center">
+  <a href="#documentation"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-documentation.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-documentation-light.svg"/><img src="./brand/readme/nav-documentation.svg" alt="Documentation"/></picture></a>&nbsp;
+  <a href="#why-this-exists"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-why-this-exists.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-why-this-exists-light.svg"/><img src="./brand/readme/nav-why-this-exists.svg" alt="Why This Exists"/></picture></a>&nbsp;
+  <a href="#three-profiles-never-one"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-three-profiles.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-three-profiles-light.svg"/><img src="./brand/readme/nav-three-profiles.svg" alt="Three Profiles"/></picture></a>&nbsp;
+  <a href="#usage"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-usage.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-usage-light.svg"/><img src="./brand/readme/nav-usage.svg" alt="Usage"/></picture></a>&nbsp;
+  <a href="#layout"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-layout.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-layout-light.svg"/><img src="./brand/readme/nav-layout.svg" alt="Layout"/></picture></a>&nbsp;
+  <a href="#performance"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-performance.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-performance-light.svg"/><img src="./brand/readme/nav-performance.svg" alt="Performance"/></picture></a>
+</p>
+
+<p align="center">
+  <a href="#three-profiles-never-one"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-gsb-storage-store-key.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-gsb-storage-store-key-light.svg"/><img src="./brand/readme/card-gsb-storage-store-key.svg" width="48.8%" alt="GSB, Storage &amp; Store-Key"/></picture></a>&nbsp;
+  <a href="#why-this-exists"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-browser-aligned-grammar.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-browser-aligned-grammar-light.svg"/><img src="./brand/readme/card-browser-aligned-grammar.svg" width="48.8%" alt="Browser-Aligned Grammar"/></picture></a>
+</p>
+
+---
+<!-- markframe:end -->
 
 Canonicalize untrusted URLs into stable, **declared-profile** lookup keys.
 
 Zero external dependencies. Unicode host mapping is an injected seam, not a
 dependency.
 
-```
-raw ──▶ Refang ──▶ Unwrap ──▶ Split ──▶ Canon ──▶ expr.Expand ──▶ SHA-256 prefixes
-        (opt-in)   (opt-in)   grammar   profile   strategy
-```
+<!-- markframe:block:normie-pipeline:start -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/diagram-normie-pipeline.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/diagram-normie-pipeline-light.svg"/><img src="./brand/readme/diagram-normie-pipeline.svg" width="100%" alt="URL CANONICALIZATION &amp; EXPANSION PIPELINE -- REFANG → UNWRAP → SPLIT → CANON → EXPAND"/></picture>
+</p>
+<!-- markframe:block:normie-pipeline:end -->
 
-## Documentation
+<!-- markframe:block:sec-docs:start -->
+<a id="documentation"></a>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/section-sec-docs.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/section-sec-docs-light.svg"/><img src="./brand/readme/section-sec-docs.svg" width="100%" alt="01 -- Documentation"/></picture>
+</p>
+<!-- markframe:block:sec-docs:end -->
 
 - **Start here** — [docs/introduction.md](docs/introduction.md) ·
   [docs/executive-summary.md](docs/executive-summary.md)
@@ -19,7 +45,12 @@ raw ──▶ Refang ──▶ Unwrap ──▶ Split ──▶ Canon ──▶ 
   [PROFILES.md](PROFILES.md) (version stamp + migration)
 - **Examples** — [example/README.md](example/README.md)
 
-## Why this exists
+<!-- markframe:block:sec-why:start -->
+<a id="why-this-exists"></a>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/section-sec-why.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/section-sec-why-light.svg"/><img src="./brand/readme/section-sec-why.svg" width="100%" alt="02 -- Why This Exists"/></picture>
+</p>
+<!-- markframe:block:sec-why:end -->
 
 A canonicalizer built on `IndexByte` scanning does not implement a URL grammar,
 it implements a guess. Two inputs that a browser resolves to `example.com`:
@@ -50,21 +81,39 @@ browser resolves it fine.
 three vanish from any pipeline built on it. `ParseIPv4` here implements full
 `inet_aton` radix rules.
 
-## Three profiles, never one
+<!-- markframe:block:sec-profiles:start -->
+<a id="three-profiles-never-one"></a>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/section-sec-profiles.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/section-sec-profiles-light.svg"/><img src="./brand/readme/section-sec-profiles.svg" width="100%" alt="03 -- Three Profiles, Never One"/></picture>
+</p>
+<!-- markframe:block:sec-profiles:end -->
 
 Conflating the lookup form with the storage form is how the fragment and
 userinfo end up in a hash, or how a stored artifact ends up carrying a
 password. They are separate contracts and every persisted row carries the
 identity of the one that produced it.
 
-| | `ProfileGSB` (`gsb-canon/1`) | `ProfileStorage` (`netstar-canon/1`) | `ProfileKey` (`netstar-key/1`) |
-| --- | --- | --- | --- |
-| purpose | Safe Browsing lookup keys | artifact graph, pivoting, analyst UI | the key of a URL store |
-| fragment | dropped | preserved | dropped |
-| userinfo | dropped | dropped, presence recorded | dropped |
-| default port | preserved | dropped | dropped |
-| percent handling | unescape repeatedly, then re-escape | RFC 3986 normalize only | unescape repeatedly, then re-escape |
-| escape set | `≤0x20`, `≥0x7f`, `#`, `%` | RFC 3986 | `≤0x20`, `≥0x7f`, `#`, `%` |
+<!-- markframe:block:normie-profiles:start -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/table-normie-profiles.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/table-normie-profiles-light.svg"/><img src="./brand/readme/table-normie-profiles.svg" width="100%" alt="TABLE 1 — PROFILE CONTRACT COMPARISON (STAMP THE PROFILE VERSION ON EVERY ROW)"/></picture>
+</p>
+
+<details>
+<summary>Copy as Markdown</summary>
+
+| Field | ProfileGSB (gsb/1) | ProfileStorage (canon/1) | ProfileKey (key/1) |
+| :--- | :--- | :--- | :--- |
+| `purpose` | Safe Browsing keys | artifact graph / UI | URL store key |
+| `fragment` | dropped | preserved | dropped |
+| `userinfo` | dropped | dropped (recorded) | dropped |
+| `default port` | preserved | dropped | dropped |
+| `percent` | repeated unescape | RFC 3986 normalize | repeated unescape |
+| `escape set` | <=0x20,>=0x7f,#,% | RFC 3986 | <=0x20,>=0x7f,#,% |
+
+<sub>TABLE 1 — PROFILE CONTRACT COMPARISON (STAMP THE PROFILE VERSION ON EVERY ROW)</sub>
+
+</details>
+<!-- markframe:block:normie-profiles:end -->
 
 `ProfileKey` is `ProfileGSB` with one change, the default port. It exists so that
 `http://h:80/` and `http://h/` are one key, and so that the stamp on a stored key says what
@@ -77,7 +126,12 @@ builds the key from `Host`, the port and `PathQuery`.
 and the first time you fix a canonicalization bug, every stored hash is
 silently stale with no way to identify which rows to recompute.
 
-## Usage
+<!-- markframe:block:sec-usage:start -->
+<a id="usage"></a>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/section-sec-usage.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/section-sec-usage-light.svg"/><img src="./brand/readme/section-sec-usage.svg" width="100%" alt="04 -- Usage"/></picture>
+</p>
+<!-- markframe:block:sec-usage:end -->
 
 ```go
 r := normie.Canon(raw, &normie.Options{
@@ -121,7 +175,12 @@ e := expr.PSL{Suffix: func(h string) (int, bool) {
 }}
 ```
 
-## Layout
+<!-- markframe:block:sec-layout:start -->
+<a id="layout"></a>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/section-sec-layout.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/section-sec-layout-light.svg"/><img src="./brand/readme/section-sec-layout.svg" width="100%" alt="05 -- Layout"/></picture>
+</p>
+<!-- markframe:block:sec-layout:end -->
 
 | path | contents |
 | --- | --- |
@@ -135,7 +194,12 @@ e := expr.PSL{Suffix: func(h string) (int, bool) {
 | `expr/` | Expansion strategies and hash prefixes. |
 | `cmd/normie/` | stdin/stdout filter. Canonical to stdout, rejects with reasons to stderr. |
 
-## Performance
+<!-- markframe:block:sec-perf:start -->
+<a id="performance"></a>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/section-sec-perf.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/section-sec-perf-light.svg"/><img src="./brand/readme/section-sec-perf.svg" width="100%" alt="06 -- Performance"/></picture>
+</p>
+<!-- markframe:block:sec-perf:end -->
 
 `ns/op` is hardware-dependent (figures below from an Apple-silicon dev box);
 `B/op` and `allocs/op` are deterministic.
@@ -201,3 +265,11 @@ injecting raw bytes into the canonical form in under five seconds
 ## License
 
 Licensed under the Apache License, Version 2.0 — see [LICENSE](LICENSE).
+
+---
+
+<div align="center">
+
+<sub>Visual modules rendered with [markframe](https://github.com/grassclaw/markframe)</sub>
+
+</div>
